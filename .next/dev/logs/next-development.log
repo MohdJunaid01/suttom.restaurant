@@ -1,0 +1,10 @@
+[00:00:01.668] Server  LOG      ✓ Ready in 1227ms
+[00:00:38.138] Server  LOG      ○ Compiling / ...
+[00:00:42.938] Server  WARN     ⚠ Cross origin request detected from 192.168.0.2 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:00:43.052] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:37.161] Server  LOG      ✓ Compiled in 135ms
+[00:02:54.193] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:22.147] Server  LOG      ✓ Compiled in 57ms
+[00:06:39.784] Server  LOG      ✓ Compiled in 167ms
+[00:09:20.564] Server  LOG      ✓ Compiled in 39ms
